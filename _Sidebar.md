@@ -1,0 +1,1 @@
+* [View in VSCode Marketplace](https://marketplace.visualstudio.com/items?itemName=Chaofan.hoi4modutilities)
