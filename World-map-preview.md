@@ -32,3 +32,4 @@ Warning filter is only visible in warnings view mode. This will affect what type
 ### Buttons
 * Refresh - reload whole world map related file from disk.
 * Toggle warnings - show/hide warning list, which shows all warnings. Warnings that are not visible on map will be shown here.
+* Open file in mod - it's enabled only when a state, strategic region or supply area is selected. Copy the file, which defined the state, strategic region or supply area, to workspace (if not exist) and open it.
