@@ -4,7 +4,7 @@
 3. Open your mod develop folder.
 4. (*Optional*) Open command palette using `Ctrl+P`. Use command `Select mod file` to set working mod descriptor (the `.mod` file).
 5. Use these entries:
-    * Command palette (`Ctrl+P`) commands: `Preview World Map` and `Preview HOI4 file`*.
+    * Command palette (`Ctrl+Shift+P`) commands: `Preview World Map` and `Preview HOI4 file`*.
     * `Preview HOI4 file` (![Preview HOI4 file button](https://github.com/herbix/hoi4modutilities/raw/master/demo/preview-icon.png))* button on right-top tool bar of text editor.
     * Open a `.dds` file.
 
