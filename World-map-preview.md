@@ -1,2 +1,34 @@
 ## Demo
 ![Demo](https://github.com/herbix/hoi4modutilities/raw/master/demo/5.gif)
+
+## How to open
+World map preview can be opened by:
+* Open command palette (`Ctrl+Shift+P`), type command `Preview world map`, and press enter to confirm.
+* Click button ![Preview HOI4 file button](https://github.com/herbix/hoi4modutilities/raw/master/demo/preview-icon.png) on tool bar of editor of the opened `default.map` file.
+
+## Map View
+* Left click to select a region, left click same region to deselect.
+* Hold right button and drag to move map.
+* Scroll mouse wheel to zoom map.
+
+## Toolbar
+### View mode
+There are different view mode that can be changed on tool bar of world map preview. View mode affects what level of regions are rendered on world map. Valid values are:
+* Province
+* State
+* Strategic Region
+* Supply Area
+* Warnings (provinces will be shown on map)
+
+### Color set
+Color set affects color rendered on provinces.
+
+### Search
+Search region by ID. In province view mode, it's province ID. In state view mode, it's state ID. etc.
+
+### Warning filter
+Warning filter is only visible in warnings view mode. This will affect what types of warnings are shown on map view.
+
+### Buttons
+* Refresh - reload whole world map related file from disk.
+* Toggle warnings - show/hide warning list, which shows all warnings. Warnings that are not visible on map will be shown here.
