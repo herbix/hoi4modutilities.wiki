@@ -13,3 +13,6 @@ Icons in focus tree are from `interface/goals.gfx`. If your focuses use icons fr
 
 ## Allow branch checkboxes
 A Focus with `allow_branch` field will have a corresponding checkbox on focus tree view, indicating whether this focus and its successors are shown. There's a `Goto` link after the checkbox, making it easier to find the branch.
+
+## Multiple focus trees
+Only first focus tree in the file is shown in preview.
