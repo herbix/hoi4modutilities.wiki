@@ -8,11 +8,15 @@
 ## Focus tree view
 * Hold button on blank and drag to move focus tree view.
 * Click a focus to navigate to focus tag in file.
+* Scroll mouse wheel to zoom whole the focus tree.
 
 Icons in focus tree are from `interface/goals.gfx`. If your focuses use icons from other files and want it to be shown in preview, please refer to: [Reference custom sprite_type in focus/technology tree](Reference-custom-sprite_type).
 
-## Allow branch checkboxes
-A Focus with `allow_branch` field will have a corresponding checkbox on focus tree view, indicating whether this focus and its successors are shown. There's a `Goto` link after the checkbox, making it easier to find the branch.
+## Search box
+Typing focus ID or part of it in the search box will highlight focuses and navigate to first matched focus. Press enter to navigate to next focus. Hold shift and press enter to navigate to previous focus.
+
+## Allow branch multi-selection combo box
+If the focus tree contains focuses with `allow_branch` field, there will be a multi-selection combo box on focus tree view, indicating whether the focuses and their successors are shown.
 
 ## Multiple focus trees in focus tree file
 Only first focus tree in the file is shown in preview.
