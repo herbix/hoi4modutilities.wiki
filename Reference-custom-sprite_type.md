@@ -15,7 +15,7 @@ focus_tree = {
 The format of the dependency is below. There must not be any spaces between each components and on the start of the line. A file can have multiple dependencies. And they can be put in any place of the file.
 
 ```
-<#!> <gfx|gui> <:> <path to the file>
+<#!> <gfx|gui|focus> <:> <path to the file>
 ```
 
 ## Resolving dependencies and updating preview
@@ -26,7 +26,7 @@ When Some of the dependencies changed in VSCode, the preview will automatically 
 ## Supported dependency types
 |File type|Native dependencies|Dependencies added by `#!`|
 |----|----|----|
-|Focus tree|`interface/goals.gfx`|`gfx`|
+|Focus tree|`interface/goals.gfx`|`gfx`, `focus` (File that contains shared focuses)|
 |Technology tree|`interface/countrytechtreeview.gui`, `interface/countrytechtreeview.gfx`, `interface/countrytechnologyview.gfx`, `interface/technologies.gfx`|`gui`, `gfx`|
 |GFX file|N/A|N/A|
 |GUI file|`<path name of GUI except ext>.gfx`|`gui`, `gfx`|
