@@ -30,3 +30,6 @@ If the focus tree contains focuses with `allow_branch` field, there will be a mu
 
 ## Multiple focus trees in focus tree file
 Only first focus tree in the file is shown in preview.
+
+## Toggle warnings button
+Show/hide warning list, which shows all warnings.
