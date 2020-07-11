@@ -32,4 +32,4 @@ If the focus tree contains focuses with `allow_branch` field, there will be a mu
 Only first focus tree in the file is shown in preview.
 
 ## Toggle warnings button
-Show/hide warning list, which shows all warnings.
+Show/hide warning list, which shows all warnings. If there're no warnings, this button is invisible.
