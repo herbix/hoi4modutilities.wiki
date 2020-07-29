@@ -27,6 +27,7 @@ When Some of the dependencies changed in VSCode, the preview will automatically 
 |File type|Native dependencies|Dependencies added by `#!`|
 |----|----|----|
 |Focus tree|`interface/goals.gfx`|`gfx`, `focus` (File that contains shared focuses)|
+|Event|N/A|`event` (Related events), `localisation`, `localization`|
 |Technology tree|`interface/countrytechtreeview.gui`, `interface/countrytechtreeview.gfx`, `interface/countrytechnologyview.gfx`, `interface/technologies.gfx`|`gui`, `gfx`|
 |GFX file|N/A|N/A|
 |GUI file|`<path name of GUI except ext>.gfx`|`gui`, `gfx`|
