@@ -15,7 +15,7 @@ focus_tree = {
 The format of the dependency is below. There must not be any spaces between each components and on the start of the line. A file can have multiple dependencies. And they can be put in any place of the file.
 
 ```
-<#!> <gfx|gui|focus> <:> <path to the file>
+<#!> <gfx|gui|focus|event|localization|localisation> <:> <path to the file>
 ```
 
 ## Resolving dependencies and updating preview
