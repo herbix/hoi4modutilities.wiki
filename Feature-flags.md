@@ -16,4 +16,4 @@ Example:
 |Flag|Default value|Description|
 |----|----|----|
 |`useConditionInFocus`|`true`|Show `conditions` list instead of `allow branches` list in focus tree preview. It can control allow branch, offset, and shared focuses. Disable this feature will also disable shared focuses.|
-|`eventTreePreview`|`false`|Enable the WIP event tree preview feature.|
+|`eventTreePreview`|`true`|Enable the event tree preview feature.|
