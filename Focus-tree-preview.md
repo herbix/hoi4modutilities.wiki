@@ -19,6 +19,9 @@ Focus tree file can reference other focus tree file like sprite files: [Referenc
 #!focus:common/national_focus/china_shared.txt
 ```
 
+## Focus tree selection
+If there're multiple focus trees in this file. A combo box will be here. Choose which focus tree you want to preview.
+
 ## Search box
 Typing focus ID or part of it in the search box will highlight focuses and navigate to first matched focus. Press enter to navigate to next focus. Hold shift and press enter to navigate to previous focus.
 
@@ -27,9 +30,6 @@ Conditions in this combo box are from `offset` and `allow_branch` field of focus
 
 ## Allow branch multi-selection combo box (deprecated, only visible when flag `useConditionInFocus` is disabled)
 If the focus tree contains focuses with `allow_branch` field, there will be a multi-selection combo box on focus tree view, indicating whether the focuses and their successors are shown.
-
-## Multiple focus trees in focus tree file
-Only first focus tree in the file is shown in preview.
 
 ## Toggle warnings button
 Show/hide warning list, which shows all warnings. If there're no warnings, this button is invisible.
