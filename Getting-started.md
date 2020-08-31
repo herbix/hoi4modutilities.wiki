@@ -1,6 +1,6 @@
 
 1. Install and enable this extension in VSCode ([View Extension in VSCode Marketplace](https://marketplace.visualstudio.com/items?itemName=Chaofan.hoi4modutilities)).
-2. Update setting `hoi4ModUtilities.installPath` to the folder that installed Heart of Iron IV.
+2. Update setting `hoi4ModUtilities.installPath` (you can open settings page of VSCode using `Ctrl+,`) to the folder that installed Heart of Iron IV.
 3. Open your mod develop folder. A mod folder should have same structure as game directory. Details about mod structure can be found [here](https://hoi4.paradoxwikis.com/Mod_structure).
 4. (*Optional*) Open command palette using `Ctrl+P`. Use command `Select mod file` to set working mod descriptor (the `.mod` file).
 5. Use these entries:
