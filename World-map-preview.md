@@ -23,6 +23,12 @@ There are different view mode that can be changed on tool bar of world map previ
 ### Color set
 Color set affects color rendered on provinces.
 
+### Display
+Display options that control world map rendering.
+* Mouse highlight - highlight mouse position.
+* Fast rendering - render map in low quality and faster.
+* Adapt zooming - hide border and label when map is small.
+
 ### Search
 Search region by ID. In province view mode, it's province ID. In state view mode, it's state ID. etc.
 
@@ -31,5 +37,6 @@ Warning filter is only visible in warnings view mode. This will affect what type
 
 ### Buttons
 * Refresh - reload whole world map related file from disk.
+* Export as image - export whole world map to a PNG file.
 * Toggle warnings - show/hide warning list, which shows all warnings. Warnings that are not visible on map will be shown here.
 * Open file in mod - it's enabled only when a state, strategic region or supply area is selected. Copy the file, which defined the state, strategic region or supply area, to workspace (if not exist) and open it.
