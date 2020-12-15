@@ -8,6 +8,7 @@ World map preview can be opened by:
 
 ## Map View
 * Left click to select a region, left click same region to deselect.
+* Double click a region to open it in editor (just like "Open file in mod" button).
 * Hold right button and drag to move map.
 * Scroll mouse wheel to zoom map.
 
