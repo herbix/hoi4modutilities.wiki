@@ -18,7 +18,7 @@ There are different view mode that can be changed on tool bar of world map previ
 * Province
 * State
 * Strategic Region
-* Supply Area
+* ~~Supply Area~~ (Removed since HOI4 1.11 or H4MU 0.5.0, you can enable it using option [hoi4ModUtilities.enableSupplyArea](Extension-settings).)
 * Warnings (provinces will be shown on map)
 
 ### Color set
@@ -26,6 +26,7 @@ Color set affects color rendered on provinces.
 
 ### Display
 Display options that control world map rendering.
+* Show supply - show railway and supply nodes.
 * Mouse highlight - highlight mouse position.
 * Fast rendering - render map in low quality and faster.
 * Adapt zooming - hide border and label when map is small.
