@@ -8,6 +8,6 @@
 5. Use these entries:
     * Command palette (`Ctrl+Shift+P`) commands: `Preview World Map` and `Preview HOI4 file`*.
     * `Preview HOI4 file` (![Preview HOI4 file button](https://github.com/herbix/hoi4modutilities/raw/master/demo/preview-icon.png))* button on right-top tool bar of text editor.
-    * Open a `.dds` file.
+    * Open a `.dds` or `.tga` file.
 
 \* *`Preview HOI4 file` (![Preview HOI4 file button](https://github.com/herbix/hoi4modutilities/raw/master/demo/preview-icon.png)) button/command is invisible, except on `.gfx`, `map/default.map`, technology tree or national focus tree files.*
