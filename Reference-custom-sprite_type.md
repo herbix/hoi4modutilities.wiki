@@ -1,3 +1,9 @@
+**Update in 0.7.4:**
+
+If you enable GFX index, then all `sprite_type`s are loaded when vscode starts. To enable GFX index, you can put `"gfxIndex"` in setting `hoi4ModUtilities.featureFlags`. For detailed information, see [Feature flags](Feature-flags) and [Extension settings](Extension-settings).
+
+**Original content:**
+
 In custom focus tree/technology tree file, modders may use icons or GUI components from GFX or GUI files in their mod. To make HOI4 mod utilities to know this and correctly render preview, some hints must be added to the focus tree/technology tree file to list dependencies of current file.
 
 ## Example
