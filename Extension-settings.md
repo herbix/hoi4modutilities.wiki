@@ -1,3 +1,5 @@
+The following settings are with other VSCode settings. To modify settings, see [Visual Studio Code User and Workspace Settings](https://code.visualstudio.com/docs/getstarted/settings).
+
 |Setting|Type|Description|
 |-------|----------|--------|
 |`hoi4ModUtilities.installPath`|`string`|Hearts of Iron IV install path. Without this, most features are broken.|
