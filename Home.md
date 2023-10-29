@@ -6,6 +6,7 @@ HOI4 Mod Utilities provide following features. Click to navigate to detail pages
   * [Focus tree preview](Focus-tree-preview)
   * [Event tree preview](Event-tree-preview)
   * [Technology tree preview](Technology-tree-preview)
+  * [GUI preview](GUI-preview)
   * [`.gfx` file preview](GFX-file-preview) (sprites used by HOI4 are defined here)
   * [`.dds` file preview](DDS-file-preview) (images files used by HOI4)
 * Other topics
