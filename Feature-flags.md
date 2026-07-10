@@ -20,3 +20,4 @@ Example:
 |`eventTreePreview`|`true`|Enable the event tree preview feature.|
 |`localisationIndex`|`false`|Show localized name display for text ID in preview.|
 |`sharedFocusIndex`|`true`|Index shared focuses thus you don't need to add the national focus files as dependency.|
+|`rightButtonDrag`|`true`|In preview window, use right mouse button to drag and scroll content.|
