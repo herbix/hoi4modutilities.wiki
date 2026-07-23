@@ -1,3 +1,7 @@
+**Update in 0.15.0:**
+
+A recommended way is using [Index](Indexing), which expands GFX index and support more types.
+
 **Update in 0.7.4:**
 
 If you enable GFX index, then all `sprite_type`s are loaded when vscode starts. To enable GFX index, you can put `"gfxIndex"` in setting `hoi4ModUtilities.featureFlags`. For detailed information, see [Feature flags](Feature-flags) and [Extension settings](Extension-settings).
