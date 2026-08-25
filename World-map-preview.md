@@ -1,5 +1,6 @@
 ## Demo
 ![Demo](https://github.com/herbix/hoi4modutilities/raw/master/demo/5.gif)
+![Demo](https://github.com/herbix/hoi4modutilities/raw/master/demo/8.gif)
 
 ## How to open
 World map preview can be opened by:
@@ -7,7 +8,9 @@ World map preview can be opened by:
 * Click button ![Preview HOI4 file button](https://github.com/herbix/hoi4modutilities/raw/master/demo/preview-icon.png) on tool bar of editor of the opened `default.map` file.
 
 ## Map View
-* Left click to select a region, left click same region to deselect.
+* In view mode, left click to select a region, left click same region to deselect.
+* In edit mode, left click to edit the selected region.
+* Middle click to select a region.
 * Double click a region to open it in editor (just like "Open file in mod" button).
 * Hold right button and drag to move map.
 * Scroll mouse wheel to zoom map.
@@ -26,13 +29,13 @@ Color set affects color rendered on provinces.
 
 ### Display
 Display options that control world map rendering.
-* Show supply - show railway and supply nodes.
 * Mouse highlight - highlight mouse position.
 * Fast rendering - render map in low quality and faster.
 * Adapt zooming - hide border and label when map is small.
 
 ### Search
 Search region by ID. In province view mode, it's province ID. In state view mode, it's state ID. etc.
+It's possible that an ID is not present on map, like new state ID. You can still use search box to select it.
 
 ### Warning filter
 Warning filter is only visible in warnings view mode. This will affect what types of warnings are shown on map view.
@@ -41,4 +44,6 @@ Warning filter is only visible in warnings view mode. This will affect what type
 * Refresh - reload whole world map related file from disk.
 * Export as image - export whole world map to a PNG file.
 * Toggle warnings - show/hide warning list, which shows all warnings. Warnings that are not visible on map will be shown here.
+* Selected: {id} - navigate to the selected region.
 * Open file in mod - it's enabled only when a state, strategic region or supply area is selected. Copy the file, which defined the state, strategic region or supply area, to workspace (if not exist) and open it.
+* Edit - toggle edit mode. This is only available for state and strategic region.
